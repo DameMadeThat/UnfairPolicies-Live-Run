@@ -21,6 +21,10 @@ Play **3v3 and 5v5** with invited players on one US East server. Each player cho
 
 Click a setting to cycle through the choices. Custom effects use the game's shot indicator. Close LIVE and open the launcher again to apply changes or check for a signed update.
 
+### CPU lineup check
+
+Activate WireGuard and open v0.2.2 or later. The launcher applies the host's latest CPU picks and verifies the installed lineup with Ashburn. If the lineup changes during startup, reopen the launcher. For a persistent mismatch, check that you have the matching Native roster update. The comparison covers CPU records and player models. Your save, HUD and inventory stay local.
+
 ### Requirements
 
 Windows x64, your own game and working Native runtime with bundled Python, a saved player, [WireGuard](https://www.wireguard.com/install/) and a private invite. Matching roster data is required for custom CPU lineups. The host assigns one seat per device.
